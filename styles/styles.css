@@ -1,0 +1,1342 @@
+/* =================================
+   ZenToolsHub - Main Stylesheet
+================================= */
+:root {
+    --primary: #4f46e5;
+    --primary-hover: #4338ca;
+    --text: #171717;
+    --muted: #737373;
+    --background: #f8fafc;
+    --white: #ffffff;
+    --border: #e5e7eb;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* Main Layout */
+.page-wrap {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px;
+    flex: 1;
+}
+
+/* Typography */
+h1, h2, h3 {
+    font-family: 'Poppins', sans-serif;
+}
+
+p {
+    color: var(--text);
+}
+
+/* =================================
+   HEADER
+================================= */
+.site-header {
+    width: 100%;
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: 7px 30px;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.site-title span {
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.menu-text {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    cursor: pointer;
+    color: var(--text);
+    transition: color 0.2s ease;
+}
+
+.menu-text:hover {
+    color: var(--primary);
+}
+
+/* =================================
+   MAIN CONTENT
+================================= */
+.main-content p {
+    margin-bottom: 20px;
+}
+
+.main-content a {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.main-content a:hover {
+    color: var(--primary-hover);
+}
+
+/* Reusable Cards */
+.card {
+    background: var(--white);
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.03);
+}
+
+/* =================================
+   FOOTER
+================================= */
+.site-footer {
+    width: 100%;
+    background: #171717;
+    color: var(--white);
+    padding: 50px 30px 25px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-brand h2 {
+    font-size: 23px;
+    margin-bottom: 8px;
+    color: var(--white);
+}
+
+.footer-brand p {
+    font-size: 14px;
+    color: #a3a3a3;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.footer-links a {
+    font-size: 14px;
+    color: #d4d4d4;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: var(--white);
+}
+
+.footer-bottom {
+    border-top: 1px solid #333;
+    padding-top: 20px;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+    color: #737373;
+    margin: 0;
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+@media (max-width: 768px) {
+.main-content {
+        padding: 20px;
+    }
+
+    .site-header {
+        padding: 18px 20px;
+    }
+
+    .site-title span {
+        font-size: 20px;
+    }
+
+    .site-footer {
+        padding: 40px 20px 20px;
+    }
+
+    .footer-links {
+        gap: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+.footer-links {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .converter {
+        padding: 22px 18px;
+        margin-top: 25px;
+    }
+
+    #result {
+        font-size: 18px;
+        padding: 20px 12px;
+    }
+
+    .cd-calculator {
+        padding: 22px 18px;
+        margin-top: 25px;
+    }
+
+    #cd-results {
+        padding: 20px 15px;
+    }
+
+    #cd-results p {
+        font-size: 13px;
+    }
+
+    .emergency-calculator {
+        padding: 22px 18px;
+        margin-top: 25px;
+    }
+
+    #emergency-results {
+        padding: 20px 15px;
+    }
+
+    #emergency-results p {
+        font-size: 13px;
+    }
+
+    .character-counter {
+        padding: 22px 18px;
+        margin-top: 25px;
+    }
+
+    .character-results {
+        padding: 20px 15px;
+    }
+
+    .character-results p {
+        font-size: 13px;
+    }
+
+    .error-page {
+        margin: 25px auto;
+        padding: 35px 20px;
+    }
+
+    .error-page h1 {
+        font-size: 65px;
+    }
+
+    .error-page h2 {
+        font-size: 21px;
+    }
+}
+
+/* =================================
+   CURRENCY CONVERTER
+================================= */
+.converter {
+    max-width: 680px;
+    margin: 40px auto 0;
+    padding: 35px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* Converter fields */
+.converter-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 22px;
+}
+
+.converter-field label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.converter input, .converter select {
+    width: 100%;
+    min-height: 52px;
+    padding: 12px 15px;
+    background: #ffffff;
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.converter input:focus, .converter select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+}
+
+/* Buttons */
+.converter button {
+    min-height: 48px;
+    padding: 12px 20px;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+#swap-currencies {
+    display: block;
+    margin: -5px auto 22px;
+    background: #f1f0ff;
+    color: var(--primary);
+}
+
+#swap-currencies:hover {
+    background: #e5e3ff;
+}
+
+#convert-button {
+    width: 100%;
+    margin-top: 5px;
+    background: var(--primary);
+    color: var(--white);
+}
+
+#convert-button:hover {
+    background: var(--primary-hover);
+    transform: translateY(-1px);
+}
+
+#convert-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Conversion result */
+#result {
+    margin-top: 28px;
+    padding: 24px 18px;
+    background: #f5f5ff;
+    border: 1px solid #e5e3ff;
+    border-radius: 12px;
+    color: var(--primary);
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.5;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+#exchange-rate, #rate-date {
+    margin: 14px 0 0;
+    font-size: 13px;
+    color: var(--text);
+    text-align: center;
+}
+
+#error-message {
+    margin: 12px 0 0;
+    color: #dc2626;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* Responsive */
+.site-title a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.site-title img {
+    width: 70px;
+    height: auto;
+}
+
+/* =================================
+   HOMEPAGE HERO
+================================= */
+.hero-section {
+    margin-bottom: 55px;
+}
+
+.hero-section h1 {
+    font-size: 36px;
+    line-height: 1.3;
+    margin-bottom: 15px;
+    color: var(--text);
+}
+
+.hero-section p {
+    max-width: 650px;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* =================================
+   FEATURED TOOLS
+================================= */
+.featured-tools {
+    width: 100%;
+}
+
+.featured-tools-header {
+    margin-bottom: 25px;
+}
+
+.featured-tools-header h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+    color: var(--text);
+}
+
+.featured-tools-header p {
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+/* =================================
+   TOOLS GRID
+================================= */
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* =================================
+   TOOL CARDS
+================================= */
+.tool-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 220px;
+    padding: 25px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.025);
+    transition: transform 0.2s ease, box-shadow 0.2s ease,
+                border-color 0.2s ease;
+}
+
+.tool-card:hover {
+    transform: translateY(-4px);
+    border-color: #c7c5ff;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.06);
+}
+
+.tool-card h3 {
+    font-size: 18px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+    color: var(--text);
+}
+
+.tool-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.tool-card a {
+    display: inline-block;
+    margin-top: auto;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--primary);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.tool-card a:hover {
+    color: var(--primary-hover);
+}
+
+/* =================================
+   RESPONSIVE
+================================= */
+@media (max-width: 900px) {
+.tools-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+.hero-section {
+        margin-bottom: 40px;
+    }
+
+    .hero-section h1 {
+        font-size: 28px;
+    }
+
+    .featured-tools-header h2 {
+        font-size: 22px;
+    }
+
+    .tools-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .tool-card {
+        min-height: auto;
+        padding: 22px;
+    }
+
+    .css-minifier section {
+        padding: 22px 18px;
+        padding: 22px 18px;
+    }
+
+    .css-minifier textarea {
+        min-height: 200px;
+        font-size: 12px;
+        min-height: 210px;
+        font-size: 12px;
+    }
+
+    .css-minifier .minifier-actions {
+        flex-direction: column;
+    }
+
+    .css-minifier .minifier-actions button {
+        width: 100%;
+    }
+
+    .css-formatter .formatter-section {
+        padding: 22px 18px;
+    }
+
+    .css-formatter textarea {
+        min-height: 220px;
+        font-size: 12px;
+    }
+
+    .css-formatter .formatter-actions {
+        flex-direction: column;
+    }
+
+    .css-formatter .formatter-actions button {
+        width: 100%;
+    }
+
+    .css-minifier section > div:not(:has(#originalSize)) {
+        flex-direction: column;
+    }
+
+    .css-minifier section > div:not(:has(#originalSize)) button {
+        width: 100%;
+    }
+}
+
+/* =================================
+   CD CALCULATOR
+================================= */
+.cd-calculator {
+    max-width: 680px;
+    margin: 40px auto 0;
+    padding: 35px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* Calculator fields */
+.cd-calculator .calculator-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 22px;
+}
+
+.cd-calculator .calculator-field label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.cd-calculator input, .cd-calculator select {
+    width: 100%;
+    min-height: 52px;
+    padding: 12px 15px;
+    background: #ffffff;
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cd-calculator input:focus, .cd-calculator select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+}
+
+/* Calculate button */
+#calculate-button {
+    width: 100%;
+    min-height: 48px;
+    margin-top: 5px;
+    padding: 12px 20px;
+    background: var(--primary);
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+#calculate-button:hover {
+    background: var(--primary-hover);
+    transform: translateY(-1px);
+}
+
+/* CD Results */
+#cd-results {
+    margin-top: 28px;
+    padding: 25px 20px;
+    background: #f5f5ff;
+    border: 1px solid #e5e3ff;
+    border-radius: 12px;
+}
+
+#cd-results h2 {
+    margin-bottom: 20px;
+    color: var(--text);
+    font-size: 19px;
+    text-align: center;
+}
+
+#cd-results p {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 0;
+    padding: 13px 0;
+    color: var(--muted);
+    font-size: 14px;
+    border-bottom: 1px solid #e5e3ff;
+}
+
+#cd-results p:last-child {
+    border-bottom: none;
+}
+
+#maturity-balance {
+    color: var(--primary) !important;
+    font-weight: 700;
+    font-size: 16px !important;
+}
+
+/* Error message */
+.cd-calculator #error-message {
+    margin: 12px 0 0;
+    color: #dc2626;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* Responsive */
+/* =================================
+   EMERGENCY FUND CALCULATOR
+================================= */
+.emergency-calculator {
+    max-width: 680px;
+    margin: 40px auto 0;
+    padding: 35px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* Calculator fields */
+.emergency-calculator .calculator-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 22px;
+}
+
+.emergency-calculator .calculator-field label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.emergency-calculator input, .emergency-calculator select {
+    width: 100%;
+    min-height: 52px;
+    padding: 12px 15px;
+    background: #ffffff;
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.emergency-calculator input:focus, .emergency-calculator select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+}
+
+/* Calculate button */
+.emergency-calculator #calculate-button {
+    width: 100%;
+    min-height: 48px;
+    margin-top: 5px;
+    padding: 12px 20px;
+    background: var(--primary);
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.emergency-calculator #calculate-button:hover {
+    background: var(--primary-hover);
+    transform: translateY(-1px);
+}
+
+/* Results */
+#emergency-results {
+    margin-top: 28px;
+    padding: 25px 20px;
+    background: #f5f5ff;
+    border: 1px solid #e5e3ff;
+    border-radius: 12px;
+}
+
+#emergency-results h2 {
+    margin-bottom: 20px;
+    color: var(--text);
+    font-size: 19px;
+    text-align: center;
+}
+
+#emergency-results p {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 0;
+    padding: 13px 0;
+    color: var(--muted);
+    font-size: 14px;
+    border-bottom: 1px solid #e5e3ff;
+}
+
+#emergency-results p:last-child {
+    border-bottom: none;
+}
+
+#target-fund {
+    color: var(--primary) !important;
+    font-weight: 700;
+    font-size: 16px !important;
+}
+
+/* Error message */
+.emergency-calculator #error-message {
+    margin: 12px 0 0;
+    color: #dc2626;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* Responsive */
+/* =================================
+   CHARACTER COUNTER
+================================= */
+.character-counter {
+    max-width: 680px;
+    margin: 40px auto 0;
+    padding: 35px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* Text input */
+.character-counter .calculator-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 22px;
+}
+
+.character-counter .calculator-field label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.character-counter textarea {
+    width: 100%;
+    min-height: 220px;
+    padding: 15px;
+    background: #ffffff;
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    outline: none;
+    resize: vertical;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.character-counter textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+}
+
+.character-counter textarea::placeholder {
+    color: #a3a3a3;
+}
+
+/* Text statistics */
+.character-results {
+    margin-top: 28px;
+    padding: 25px 20px;
+    background: #f5f5ff;
+    border: 1px solid #e5e3ff;
+    border-radius: 12px;
+}
+
+.character-results h2 {
+    margin-bottom: 20px;
+    color: var(--text);
+    font-size: 19px;
+    text-align: center;
+}
+
+.character-results p {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 0;
+    padding: 13px 0;
+    color: var(--muted);
+    font-size: 14px;
+    border-bottom: 1px solid #e5e3ff;
+}
+
+.character-results p:last-child {
+    border-bottom: none;
+}
+
+/* Clear button */
+#clear-button {
+    width: 100%;
+    min-height: 48px;
+    margin-top: 22px;
+    padding: 12px 20px;
+    background: var(--primary);
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+#clear-button:hover {
+    background: var(--primary-hover);
+    transform: translateY(-1px);
+}
+
+/* Responsive */
+/* =================================
+   CSS MINIFIER
+================================= */
+.css-minifier {
+    max-width: 850px;
+    margin: 0px auto 0;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Sections */
+.css-minifier section {
+    margin-bottom: 25px;
+    padding: 30px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+    margin-top: 25px;
+    padding: 30px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+}
+
+.css-minifier section h2 {
+    margin-bottom: 18px;
+    color: var(--text);
+    font-size: 19px;
+    margin-bottom: 18px;
+    color: var(--text);
+    font-size: 19px;
+}
+
+/* Text areas */
+.css-minifier textarea {
+    display: block;
+    width: 100%;
+    min-height: 240px;
+    padding: 16px;
+    background: #fafafa;
+    color: var(--text);
+    font-family: monospace;
+    font-size: 13px;
+    line-height: 1.6;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    outline: none;
+    resize: vertical;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    display: block;
+    width: 100%;
+    min-height: 260px;
+    padding: 16px;
+    background: #fafafa;
+    color: var(--text);
+    font-family: monospace;
+    font-size: 13px;
+    line-height: 1.6;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    outline: none;
+    resize: vertical;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.css-minifier textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+}
+
+.css-minifier textarea::placeholder {
+    color: #a3a3a3;
+    color: #a3a3a3;
+}
+
+.css-minifier textarea[readonly] {
+    background: #f5f5f5;
+    background: #f5f5f5;
+}
+
+/* Button containers */
+.css-minifier .minifier-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+/* Buttons */
+.css-minifier button {
+    min-height: 44px;
+    padding: 11px 20px;
+    background: var(--primary);
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+    min-height: 44px;
+    padding: 11px 20px;
+    background: var(--primary);
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.css-minifier button:hover {
+    background: var(--primary-hover);
+    transform: translateY(-1px);
+    background: var(--primary-hover);
+    transform: translateY(-1px);
+}
+
+/* Secondary button */
+.css-minifier #clearButton {
+    background: #f1f1f5;
+    color: var(--text);
+    background: #f1f1f5;
+    color: var(--text);
+}
+
+.css-minifier #clearButton:hover {
+    background: #e5e5eb;
+    background: #e5e5eb;
+}
+
+/* Statistics */
+.css-minifier .minifier-statistics {
+    padding: 20px;
+    background: #f5f5ff;
+    border: 1px solid #e5e3ff;
+    border-radius: 12px;
+}
+
+.css-minifier .minifier-statistics p {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 0;
+    padding: 13px 0;
+    color: var(--muted);
+    font-size: 14px;
+    border-bottom: 1px solid #e5e3ff;
+}
+
+.css-minifier .minifier-statistics p:last-child {
+    border-bottom: none;
+}
+
+.css-minifier .minifier-statistics strong {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.css-minifier #message {
+    margin: 15px 0 0;
+    font-size: 13px;
+    margin: 15px 0 0;
+    font-size: 13px;
+}
+
+/* Information section */
+.css-minifier .minifier-information p {
+    margin-bottom: 12px;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.css-minifier .minifier-information p:last-child {
+    margin-bottom: 0;
+}
+
+/* Responsive */
+/* =================================
+   404 ERROR PAGE
+================================= */
+.error-page {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 50px 30px;
+    text-align: center;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+}
+
+.error-page h1 {
+    margin-bottom: 10px;
+    color: var(--primary);
+    font-size: 80px;
+    line-height: 1.2;
+}
+
+.error-page h2 {
+    margin-bottom: 15px;
+    color: var(--text);
+    font-size: 25px;
+}
+
+.error-page p {
+    margin-bottom: 25px;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.error-home-link {
+    display: inline-block;
+    padding: 13px 22px;
+    background: var(--primary);
+    color: var(--white) !important;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 9px;
+    text-decoration: none;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.error-home-link:hover {
+    background: var(--primary-hover);
+    transform: translateY(-2px);
+}
+
+/* =================================
+   CSS FORMATTER & ORGANIZER
+================================= */
+.css-formatter {
+    max-width: 850px;
+    margin: 40px auto 0;
+}
+
+.css-formatter .formatter-section {
+    margin-bottom: 25px;
+    padding: 30px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+}
+
+.css-formatter h2 {
+    margin-bottom: 18px;
+    color: var(--text);
+    font-size: 19px;
+}
+
+.css-formatter textarea {
+    display: block;
+    width: 100%;
+    min-height: 280px;
+    padding: 16px;
+    background: #fafafa;
+    color: var(--text);
+    font-family: monospace;
+    font-size: 13px;
+    line-height: 1.6;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    outline: none;
+    resize: vertical;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.css-formatter textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+}
+
+.css-formatter textarea[readonly] {
+    background: #f5f5f5;
+}
+
+.css-formatter textarea::placeholder {
+    color: #a3a3a3;
+}
+
+.css-formatter .formatter-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.css-formatter button {
+    min-height: 44px;
+    padding: 11px 20px;
+    background: var(--primary);
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.css-formatter button:hover {
+    background: var(--primary-hover);
+    transform: translateY(-1px);
+}
+
+.css-formatter #clearButton {
+    background: #f1f1f5;
+    color: var(--text);
+}
+
+.css-formatter #clearButton:hover {
+    background: #e5e5eb;
+}
+
+.css-formatter #formatterMessage {
+    margin: 15px 0 0;
+    font-size: 13px;
+}
+
+.css-formatter .formatter-information ul {
+    padding-left: 22px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* =================================
+   CSS MINIFIER
+================================= */
+/* Sections */
+/* Text areas */
+/* Button containers */
+.css-minifier section > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+/* Buttons */
+/* Clear button */
+/* Statistics */
+.css-minifier section > div:has(#originalSize) {
+    padding: 20px;
+    background: #f5f5ff;
+    border: 1px solid #e5e3ff;
+    border-radius: 12px;
+}
+
+.css-minifier section > div:has(#originalSize) p {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 0;
+    padding: 13px 0;
+    color: var(--muted);
+    font-size: 14px;
+    border-bottom: 1px solid #e5e3ff;
+}
+
+.css-minifier section > div:has(#originalSize) p:last-child {
+    border-bottom: none;
+}
+
+.css-minifier section > div:has(#originalSize) strong {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+/* Status message */
+/* Information section */
+.css-minifier section:last-child p {
+    margin-bottom: 12px;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.css-minifier section:last-child p:last-child {
+    margin-bottom: 0;
+}
+
+/* Responsive */
+
+
+
+/* =================================
+   HEADER NAVIGATION BUTTON
+================================= */
+
+.main-navigation {
+    display: flex;
+    align-items: center;
+}
+
+.main-navigation .nav-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 22px;
+    background: var(--primary);
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 9px;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.main-navigation .nav-button:hover {
+    background: var(--primary-hover);
+    color: var(--white);
+    transform: translateY(-1px);
+}
+
+@media (max-width: 480px) {
+    .main-navigation .nav-button {
+        padding: 9px 17px;
+        font-size: 13px;
+    }
+}
